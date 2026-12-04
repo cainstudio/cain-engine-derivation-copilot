@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-engine-derivation-copilot",
+ "component": "derivation-copilot",
+ "description": "Derivation copilot: verified step-by-step mathematical derivation",
+ "recorded_at": "2026-12-04T12:16:28.837723Z",
+ "command": "python3 -m pytest -q derivation-copilot",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 16 passed in 2.09s ==============================",
+ "evidence_sha256": "9a9d1434fbf4a61e5ca1803490490922e0bd04d089b51da307f00825cee4fb59",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
